@@ -1,6 +1,6 @@
 Welcome to the NtopngDataEditor wiki!
 
-**UNB CIC Network traffic Flow Generator (formerly ISCXFlowMeter)**
+**UNB - CIC Network traffic Flow Generator (formerly ISCXFlowMeter)**
 
 CICFlowMeter is a network traffic flow generator which has been written in Java and offers more flexibility in terms of choosing the features you want to calculate, adding new ones, and also having a better control of the duration of the flow timeout.
 
@@ -10,7 +10,7 @@ The output of the application is the CSV format file that have six columns as la
 
 Note that TCP flows are usually terminated upon connection teardown (by FIN packet) while UDP flows are terminated by a flow timeout. The flow timeout value can be assigned arbitrarily by the individual scheme e.g., 600 seconds for both TCP and UDP.
 
-For more information visit this website: http://www.unb.ca/cic/datasets/flowmeter.html
+For more information please visit this website: http://www.unb.ca/cic/datasets/flowmeter.html
 
 **NTOPNG**
 
